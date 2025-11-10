@@ -1,4 +1,3 @@
-// src/controllers/user.controller.ts
 import { Request, Response, NextFunction } from 'express';
 import { userService } from '../services/user.service';
 import { CreateUserDTO, UpdateUserDTO } from '../dtos/user.dto';
