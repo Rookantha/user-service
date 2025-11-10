@@ -8,8 +8,8 @@ const app = express();
 app.use(express.json());
 
 app.use(cors({
-  origin: 'http://localhost:5173',  // frontend URL
-  credentials: false,                // true if using cookies
+    origin: 'http://localhost:5173',  // frontend URL
+    credentials: false,                // true if using cookies
 }));
 
 // Health check
